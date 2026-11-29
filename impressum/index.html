@@ -25,6 +25,29 @@ body{margin:0;background:#F7F5F0}
 a{color:#14233C}a:hover{color:#8A6A22}
 html{scroll-behavior:smooth}
 @media (max-width:700px){h1{font-size:36px!important}h2{font-size:28px!important}}
+.prose{max-width:780px;margin:0 auto;padding:56px 32px 16px;font-size:17px;line-height:1.7;color:#2D3748}
+.prose h2{font-size:28px;font-weight:800;color:#14233C;margin:44px 0 12px;letter-spacing:-.3px;line-height:1.25}
+.prose h2:first-child{margin-top:0}
+.prose h3{font-size:19px;font-weight:700;color:#14233C;margin:28px 0 8px}
+.prose p{margin:0 0 16px}.prose ul,.prose ol{margin:0 0 18px;padding-left:22px}.prose li{margin:6px 0}
+.prose strong{color:#14233C}
+.prose code{background:#F3ECDC;padding:2px 6px;border-radius:4px;font-size:15px}
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;background:#fff;border:1px solid #E4E0D6;border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+.prose th{background:#14233C;color:#fff;text-align:left;font-weight:600;padding:10px 14px}
+.prose td{padding:10px 14px;border-top:1px solid #E4E0D6;vertical-align:top}
+.prose a{color:#8A6A22;font-weight:600}
+.label-sample{background:#fff;border:2px solid #14233C;border-radius:10px;padding:20px 24px;margin:8px 0 22px;font-size:14px;line-height:1.55}
+.label-sample p{margin:0 0 8px}
+.pict{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border:3px solid #C8102E;transform:rotate(45deg);font-weight:900;margin:4px 12px 4px 4px}
+.crumbs{font-size:14px;color:#B8C1CF;margin:0}.crumbs a{color:#E2C47E;text-decoration:none}
+.faq details{background:#fff;border:1px solid #E4E0D6;border-radius:10px;padding:16px 20px;margin:0 0 12px}
+.faq summary{font-weight:700;cursor:pointer;color:#14233C;font-size:17px}
+.faq details p{margin:10px 0 0}
+.rel{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.rel a{display:block;background:#fff;border:1px solid #E4E0D6;border-radius:12px;padding:20px;text-decoration:none;color:#14233C;font-weight:700}
+.rel a span{display:block;font-weight:400;color:#4A5568;font-size:15px;margin-top:6px}
+.rel a:hover{border-color:#C9A24A}
+.more{display:inline-block;margin-top:auto;font-weight:700;color:#8A6A22;text-decoration:none}
 </style>
 </head>
 <body>
@@ -38,8 +61,8 @@ html{scroll-behavior:smooth}
 </a>
 <nav aria-label="Hauptnavigation" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
 <a href="/#leistungen" style="text-decoration: none">Leistungen</a>
-<a href="/#ablauf" style="text-decoration: none">Ablauf</a>
 <a href="/#preise" style="text-decoration: none">Preise</a>
+<a href="/ratgeber/" style="text-decoration: none">Ratgeber</a>
 <a href="/#faq" style="text-decoration: none">FAQ</a>
 <a href="/en/legal-notice/" style="text-decoration: none; font-weight: 700" lang="en" hreflang="en">EN</a>
 </nav>
@@ -63,6 +86,7 @@ html{scroll-behavior:smooth}
 </main>
 
 <footer style="background: #0E1A2D; color: #B8C1CF">
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 8px; display: flex; flex-wrap: wrap; gap: 48px; font-size: 15px"><nav aria-label="Leistungen" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Leistungen</p><a href="/sicherheitsdatenblatt-erstellen-lassen/" style="color: #E6E9EE; text-decoration: none">Sicherheitsdatenblatt</a><a href="/ufi-code-pcn-meldung/" style="color: #E6E9EE; text-decoration: none">UFI und PCN</a><a href="/clp-etikett-erstellen/" style="color: #E6E9EE; text-decoration: none">CLP-Etikett</a><a href="/cl-meldung/" style="color: #E6E9EE; text-decoration: none">C&amp;L-Meldung</a></nav><nav aria-label="Branchen" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Branchen</p><a href="/branchen/kerzen-wax-melts/" style="color: #E6E9EE; text-decoration: none">Kerzen und Wax Melts</a><a href="/branchen/raumduft-aetherische-oele/" style="color: #E6E9EE; text-decoration: none">Raumduft und ätherische Öle</a><a href="/branchen/reinigungsmittel/" style="color: #E6E9EE; text-decoration: none">Reinigungsmittel</a><a href="/ratgeber/" style="color: #E6E9EE; text-decoration: none">Ratgeber</a></nav></div>
 <div style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
 <p style="margin: 0">© 2026 hazadoc · ZK Online-Vertrieb e.K.</p>
 <nav aria-label="Rechtliches" style="display: flex; gap: 24px">
