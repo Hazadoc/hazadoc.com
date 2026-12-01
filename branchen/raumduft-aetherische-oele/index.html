@@ -37,7 +37,7 @@ html{scroll-behavior:smooth}
 .prose p{margin:0 0 16px}.prose ul,.prose ol{margin:0 0 18px;padding-left:22px}.prose li{margin:6px 0}
 .prose strong{color:#14233C}
 .prose code{background:#F3ECDC;padding:2px 6px;border-radius:4px;font-size:15px}
-.prose table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;background:#fff;border:1px solid #E4E0D6;border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;background:#fff;border:1px solid #E4E0D6;border-radius:10px;overflow:hidden}
 .prose th{background:#14233C;color:#fff;text-align:left;font-weight:600;padding:10px 14px}
 .prose td{padding:10px 14px;border-top:1px solid #E4E0D6;vertical-align:top}
 .prose a{color:#8A6A22;font-weight:600}
@@ -53,6 +53,9 @@ html{scroll-behavior:smooth}
 .rel a span{display:block;font-weight:400;color:#4A5568;font-size:15px;margin-top:6px}
 .rel a:hover{border-color:#C9A24A}
 .more{display:inline-block;margin-top:auto;font-weight:700;color:#8A6A22;text-decoration:none}
+.tw{overflow-x:auto;margin:8px 0 22px}.tw table{margin:0}
+@media (max-width:600px){.prose table{font-size:14px}.prose th,.prose td{padding:8px 10px}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 </style>
 </head>
 <body>
@@ -102,14 +105,14 @@ html{scroll-behavior:smooth}
 
 <h2>Reed Diffuser und Raumsprays</h2>
 <p>Reed Diffuser enthalten neben dem Duftöl meist ein Lösemittel. Je nach Lösemittel sind sie als aspirationsgefährlich (H304), augenreizend oder entzündbar eingestuft. Raumsprays mit Alkohol sind häufig entzündbar (H225 oder H226). Für Sprays mit Treibgas gilt zusätzlich die Aerosolrichtlinie mit eigenen Kennzeichnungs- und Prüfpflichten.</p>
-<table>
+<div class="tw"><table>
 <tr><th>Produkt</th><th>häufige Einstufung</th><th>Besonderheiten</th></tr>
 <tr><td>Ätherisches Öl (rein)</td><td>H304, H315, H317, H226, H411</td><td>Stoff; C&amp;L-Meldung bei Import; Kindersicherung bei H304</td></tr>
 <tr><td>Reed Diffuser</td><td>H304, H317, H319, H412</td><td>oft Kindersicherung und tastbarer Hinweis nötig</td></tr>
 <tr><td>Raumspray mit Alkohol</td><td>H225/H226, H319, H317</td><td>UFI bei Gesundheits- oder physikalischer Gefahr</td></tr>
 <tr><td>Aerosol-Raumspray</td><td>H222, H229</td><td>zusätzlich Aerosolrichtlinie 75/324/EWG</td></tr>
 <tr><td>Autoduft</td><td>H317, H412</td><td>Etikett oft sehr klein: Faltetikett</td></tr>
-</table>
+</table></div>
 
 <h2>Abgrenzung zur Kosmetik</h2>
 <p>Ätherische Öle, die für die Anwendung auf der Haut beworben werden (Massageöle, „Aromatherapie auf der Haut“), sind kosmetische Mittel. Für sie gilt die Kosmetikverordnung mit Sicherheitsbewertung und CPNP-Meldung, nicht die CLP-Kennzeichnung. Für Duftlampe, Diffuser und Raumbeduftung gelten dagegen CLP und REACH. Achte darauf, dass Produkttext und Etikett zur gewählten Einordnung passen.</p>

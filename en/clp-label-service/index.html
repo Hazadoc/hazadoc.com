@@ -38,7 +38,7 @@ html{scroll-behavior:smooth}
 .prose p{margin:0 0 16px}.prose ul,.prose ol{margin:0 0 18px;padding-left:22px}.prose li{margin:6px 0}
 .prose strong{color:#14233C}
 .prose code{background:#F3ECDC;padding:2px 6px;border-radius:4px;font-size:15px}
-.prose table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;background:#fff;border:1px solid #E4E0D6;border-radius:10px;overflow:hidden;display:block;overflow-x:auto}
+.prose table{width:100%;border-collapse:collapse;margin:8px 0 22px;font-size:15px;background:#fff;border:1px solid #E4E0D6;border-radius:10px;overflow:hidden}
 .prose th{background:#14233C;color:#fff;text-align:left;font-weight:600;padding:10px 14px}
 .prose td{padding:10px 14px;border-top:1px solid #E4E0D6;vertical-align:top}
 .prose a{color:#8A6A22;font-weight:600}
@@ -54,6 +54,9 @@ html{scroll-behavior:smooth}
 .rel a span{display:block;font-weight:400;color:#4A5568;font-size:15px;margin-top:6px}
 .rel a:hover{border-color:#C9A24A}
 .more{display:inline-block;margin-top:auto;font-weight:700;color:#8A6A22;text-decoration:none}
+.tw{overflow-x:auto;margin:8px 0 22px}.tw table{margin:0}
+@media (max-width:600px){.prose table{font-size:14px}.prose th,.prose td{padding:8px 10px}}
+h1,h2,h3{overflow-wrap:break-word;hyphens:auto;-webkit-hyphens:auto}
 </style>
 </head>
 <body>
@@ -67,8 +70,8 @@ html{scroll-behavior:smooth}
 </a>
 <nav aria-label="Main navigation" style="display: flex; flex-wrap: wrap; gap: 28px; font-size: 15px; font-weight: 500">
 <a href="/en/#leistungen" style="text-decoration: none">Services</a>
-<a href="/en/#ablauf" style="text-decoration: none">Process</a>
 <a href="/en/#preise" style="text-decoration: none">Pricing</a>
+<a href="/en/guides/" style="text-decoration: none">Guides</a>
 <a href="/en/#faq" style="text-decoration: none">FAQ</a>
 <a href="/clp-etikett-erstellen/" style="text-decoration: none; font-weight: 700" lang="de" hreflang="de">DE</a>
 </nav>
@@ -134,7 +137,7 @@ html{scroll-behavior:smooth}
 </main>
 
 <footer style="background: #0E1A2D; color: #B8C1CF">
-<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 8px; display: flex; flex-wrap: wrap; gap: 48px; font-size: 15px"><nav aria-label="Services" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Services</p><a href="/en/safety-data-sheet-service/" style="color: #E6E9EE; text-decoration: none">Safety data sheets</a><a href="/en/ufi-code-pcn-notification/" style="color: #E6E9EE; text-decoration: none">UFI and PCN</a><a href="/en/clp-label-service/" style="color: #E6E9EE; text-decoration: none">CLP labels</a><a href="/en/cl-notification/" style="color: #E6E9EE; text-decoration: none">C&amp;L notification</a></nav><nav aria-label="Industries" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Industries</p><a href="/en/industries/candles-wax-melts/" style="color: #E6E9EE; text-decoration: none">Candles and wax melts</a><a href="/en/industries/home-fragrance-essential-oils/" style="color: #E6E9EE; text-decoration: none">Home fragrance and essential oils</a><a href="/en/industries/cleaning-products/" style="color: #E6E9EE; text-decoration: none">Cleaning products</a></nav></div>
+<div style="max-width: 1180px; margin: 0 auto; padding: 40px 32px 8px; display: flex; flex-wrap: wrap; gap: 48px; font-size: 15px"><nav aria-label="Services" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Services</p><a href="/en/safety-data-sheet-service/" style="color: #E6E9EE; text-decoration: none">Safety data sheets</a><a href="/en/ufi-code-pcn-notification/" style="color: #E6E9EE; text-decoration: none">UFI and PCN</a><a href="/en/clp-label-service/" style="color: #E6E9EE; text-decoration: none">CLP labels</a><a href="/en/cl-notification/" style="color: #E6E9EE; text-decoration: none">C&amp;L notification</a></nav><nav aria-label="Industries" style="display: flex; flex-direction: column; gap: 8px; min-width: 200px"><p style="margin: 0 0 4px; color: #E2C47E; font-weight: 700">Industries</p><a href="/en/industries/candles-wax-melts/" style="color: #E6E9EE; text-decoration: none">Candles and wax melts</a><a href="/en/industries/home-fragrance-essential-oils/" style="color: #E6E9EE; text-decoration: none">Home fragrance and essential oils</a><a href="/en/industries/cleaning-products/" style="color: #E6E9EE; text-decoration: none">Cleaning products</a><a href="/en/guides/" style="color: #E6E9EE; text-decoration: none">Guides</a></nav></div>
 <div style="max-width: 1180px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; font-size: 14px">
 <p style="margin: 0">© 2026 hazadoc · ZK Online-Vertrieb e.K.</p>
 <nav aria-label="Legal" style="display: flex; gap: 24px">
